@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "KCS Helper",
+    "version": "1.0.0",
+    "action": { "default_popup": "index.html" },
+    "host_permissions": ["http://localhost:5173/*","https://api.openai.com/*"],
+    "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src https://api.openai.com http://localhost:5173 ws://localhost:5173"
+  },
+    "permissions": ["activeTab", "tabs", "scripting","storage"],
+    "background": {
+    "service_worker": "src/background.ts"
+  },
+    "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content.ts"],
+      "run_at": "document_end",
+      "all_frames": true
+    }
+  ]
+  }
