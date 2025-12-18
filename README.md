@@ -3,6 +3,8 @@
 The KCS Style Checker is a Chrome extension designed to help authors validate Knowledge-Centered Service (KCS) articles against internal styling rules. 
 It extracts article content directly from the page you’re viewing, analyzes it, and sends the text to OpenAI’s API for rule-based evaluation. 
 
+https://github.com/user-attachments/assets/9fc66f44-0596-4817-ae3c-875893940b81
+
 ## Installation
 
 ### 1. Clone repo
